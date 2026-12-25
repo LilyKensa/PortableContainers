@@ -1,0 +1,8 @@
+# Language file to use, loaded from plugins/PortableContainers/lang/<locale>.yml
+locale: en-us
+
+# How many containers a player can carry at once
+max-containers: 10
+
+# Fraction of walking speed lost per carried container (0.1 = 10%)
+slowness-per-container: 0.1

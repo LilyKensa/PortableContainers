@@ -1,0 +1,8 @@
+name: PortableContainers
+version: '${version}'
+
+main: dev.huey.portableContainers.PortableContainers
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ zHueyz ]

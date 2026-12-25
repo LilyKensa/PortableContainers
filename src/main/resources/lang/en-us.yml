@@ -1,0 +1,5 @@
+# Messages use MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+container:
+  picked-up: "<green>Picked up <container>."
+  put-down: "<yellow>Put down <container>."
+  limit-reached: "<red>You can't carry any more containers."
